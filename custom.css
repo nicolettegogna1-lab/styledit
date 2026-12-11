@@ -1,0 +1,36 @@
+
+/* Classic Corporate Color Palette */
+
+/* Navigation background */
+.bg-primary {
+    background-color: #233B58 !important;
+}
+
+/* Primary text color */
+.text-primary {
+    color: #233B58 !important;
+}
+
+/* Website links */
+a {
+    color: #233B58;
+}
+
+/* Link hover effect */
+a:hover {
+    color: #647D98;
+}
+
+/* Social media icons */
+.social-icons .social-icon {
+    background-color: #233B58;
+}
+
+.social-icons .social-icon:hover {
+    background-color: #647D98;
+}
+
+/* Website background */
+body {
+    background-color: #FFFFFF;
+}
