@@ -1,0 +1,44 @@
+
+    .footer {
+    position: relative;
+    background-color: #292929;
+    text-align: center;
+    padding: 25px;
+}
+    .content {
+    position: relative;
+    background-color: #FFFFFF;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+}
+    .header {
+    position: relative;
+    background-color: #D8C7B5;
+    text-align: center;
+    padding: 40px;
+}
+body{
+    background-color: #F8F5F0;
+    font-family: Arial, sans-serif;
+    color: #292929;
+    margin: 0;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.footer a {
+    color: #FFFFFF;
+    margin: 10px;
+}
+iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
